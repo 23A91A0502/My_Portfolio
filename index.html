@@ -1,0 +1,189 @@
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="style.css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--font awesome cdn-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!--swiperjs cdn link-->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+        <!--google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Mozilla+Headline:wght@200..700&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!--header-->
+        <div class="header">
+            <div class="logo">
+                <img class="star-img" src="./star2.png">
+                Madhumitha.
+            </div>
+            <div class="bar" onclick="teruvu()"><i class="fa-solid fa-bars"></i></div>
+            <div onclick="musai()" class="mobile-options">
+            <span>&times</span>
+            <div><a href="#home">Home</a></div>
+            <div><a href="#about">About</a></div>
+            <div><a href="#skills">Skills</a></div>
+            <div><a href="#projects">Projects</a></div>
+            <div><a href="#contact">Contact</a></div>
+        </div>
+            <div class="menu">
+                <div class="home"><a href="#home">Home</a></div>
+                <div class="about"><a href="#about">About</a></div>
+                <div class="skills"><a href="#skills">Skills</a></div>
+                <div class="projects"><a href="#projects">Projects</a></div>
+                <div class="contact"><a href="#contact">Contact</a></div>
+            </div>
+        </div>
+        <!--home content design-->
+        <div class="home-body" id="home">
+            
+            <div class="home-content">
+               <h1>Hi, I'm <span class="gradient-text" id="span2">Madhumitha Akula</span></h1>
+               <h3>Web Developer</h3>
+               <p>As a web developer, I transform concepts into interactive, user-centered web applications.
+                  I enjoy solving problems through clean code, thoughtful design, and innovative solutions.
+                  Every project I work on is driven by creativity, precision, and a desire to make an impact.</p>
+               <div class="get-start-btn"><a href="#about">Get Started</a></div>
+            </div>
+            <div class="home-image"></div>
+        </div>
+        <!--about page design-->
+        <div class="about-body" id="about">
+            <div class="about-heading"><h1 class="gradient-text">About Me</h1></div>
+            <div class="abt-box">
+                <div class="abt-image"></div>
+                <div class="abt-content">
+                    <p>Hello, my name is Madhumitha Akula. I am currently an undergraduate student in the Department of Computer Science and Engineering at Aditya University, Andhra Pradesh, India.
+                        I am interested in web designing, especially in creating user-friendly and visually appealing websites. I always thought technology had a lot of interesting ways to connect people and share ideas. 
+                        
+                        Welcome to my personal website, where I share my skills and projects as a way to introduce myself.
+                    </p>
+                    <div class="resume-btn"><a href="https://drive.google.com/file/d/1Qc5xpKrjbm4NgztIb7WtQGlEpOEorus0/view?usp=sharing">Resume</a></div>
+                </div>
+            </div>
+        </div>
+        <!--skills design-->
+        <div class="skills-body" id="skills">
+          <div class="about-heading"><h1 class="gradient-text">My Skills</h1></div>
+          <div class="card-wrapper swiper">
+            <ul class="card-list swiper-wrapper">
+                <!--html-->
+              <li class="card-item swiper-slide">
+                <a href="https://www.credly.com/badges/85f5c246-5565-41de-8115-470ac5ea5c4c/public_url" class="card-link">
+                    <div class="img" id="html-img"></div>
+                    <div class="view-btn" id="view-btn-html">View</div>
+                </a>
+              </li>
+              <!--css-->
+              <li class="card-item swiper-slide">
+                <a href="https://www.credly.com/badges/081c0f82-8a60-455b-9eb9-67a59126ef32/public_url" class="card-link">
+                    <div class="img" id="css-img"></div>
+                    <div class="view-btn" id="view-btn-css">View</div>
+                </a>
+              </li>
+              <!--js-->
+              <li class="card-item swiper-slide">
+                <a href="https://www.credly.com/badges/783fa8b4-db60-42d3-97a0-9c5adf3a838b/public_url" class="card-link">
+                    <div class="img" id="js-img"></div>
+                    <div class="view-btn" id="view-btn-js">View</div>
+                </a>
+              </li>
+              <!--c-->
+              <li class="card-item swiper-slide">
+                <a href="https://drive.google.com/file/d/1YjnEUhnNTKzGLn2e8r1LfB3Y7nulcsM8/view?usp=sharing" class="card-link">
+                    <div class="img" id="c-img"></div>
+                    <div class="view-btn" id="view-btn-c">View</div>
+                </a>
+              </li>
+              <!--cpp-->
+              <li class="card-item swiper-slide">
+                <a href="https://drive.google.com/file/d/1UA0LmSbD7c1aFyHJ5N7ECLYWTW9GR7B3/view?usp=sharing" class="card-link">
+                    <div class="img" id="cpp-img"></div>
+                    <div class="view-btn" id="view-btn-cpp">View</div>
+                </a>
+              </li>
+              <!--pyt-->
+              <li class="card-item swiper-slide">
+                <a href="https://www.credly.com/badges/efeaec1f-bccc-4627-bbc1-a4d34172ba54/public_url" class="card-link">
+                    <div class="img" id="py-img"></div>
+                    <div class="view-btn" id="view-btn-py">View</div>
+                </a>
+              </li>
+              <!--java-->
+              <li class="card-item swiper-slide">
+                <a href="https://drive.google.com/file/d/1wgelRAiyDmm51-SNGOW8hjHrOxzM4Apg/view?usp=sharing" class="card-link">
+                    <div class="img" id="jv-img"></div>
+                    <div class="view-btn" id="view-btn-jv">View</div>
+                </a>
+              </li>
+            </ul>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+        <!--projects section-->
+        <div class="proj-body" id="projects">
+          <div id="proj-heading" class="about-heading"><h1 class="gradient-text">Recent Project</h1></div>
+          <div class="proj-box">
+             <div class="proj-content">
+              <h2>Algonest - Master Coding & DSA for Interviews 🚀</h2>
+              <p>A collaborative platform offering structured roadmaps, curated resources, and 90+ top interview problems.
+                 Designed to help students learn, practice, and excel in Data Structures & Algorithms efficiently.
+                </p>
+              <a href="https://6845410517b3dfcdd2a8e77c--algonest-feelslikealearninghome.netlify.app/" class="demo"><div>Explore</div></a>
+             </div>
+             <div class="proj-image"></div>
+          </div>
+        </div>
+        <!--contact section-->
+        <div class="cont-body" id="contact">
+          <div class="about-heading"><h1 class="gradient-text">Get in Touch</h1></div>
+          <div class="cont-box">
+            <div class="cont-content">
+              <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out with any inquiries, and I'll be in touch.</p>
+              <form id="contact-form">
+                  <div class="form-group1">
+                    <label for="name">Name</label>
+                    <input type="text" placeholder="Enter your name" style="font-family:Poppins, sans-serif;" id="name" name="name" required>
+                  </div>
+
+                  <div class="form-group2">
+                    <label for="email">Email</label>
+                    <input type="email" placeholder="Enter your email" style="font-family:Poppins, sans-serif;" id="email" name="email" required>
+                  </div>
+
+                  <div class="form-group3">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Enter your message" style="font-family:Poppins, sans-serif;" name="message" rows="6" required></textarea>
+                  </div>
+
+                  <button class="demo" type="submit">Send</button>
+              </form>
+
+            <p id="status-msg" style="margin-top:10px; font-family:Poppins, sans-serif;"></p>
+            </div>
+          </div>
+        </div>
+        <!--footet-->
+        <div class="footer">
+          <div class="footer-links">
+          <a href="mailto:akulamadhumitha11@gmail.com"><div class="envelope"><i class="fa-solid fa-envelope"></i></div></a>
+          <a href="https://github.com/23A91A0502"><div class="github"><i class="fa-brands fa-github"></i></div></a>
+          <a href="https://www.linkedin.com/in/madhumitha-akula-643823283/"><div class="linkin"><i class="fa-brands fa-linkedin"></i></div></a>
+          </div>
+          <div class="copyrgt">
+          <i class="fa-regular fa-copyright"></i>
+          <p>Designed by Madhu 2025  &#10084;</p>
+          </div>
+        </div>
+        <!--linking swiperjs script-->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <!--emailjs linking-->
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+        
+        <script src="./scriptjs.js"></script>
+    </body>
+</html>
